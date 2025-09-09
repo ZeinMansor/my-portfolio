@@ -1,0 +1,100 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "Full-stack e-commerce solution built with Spring Boot and React, featuring user authentication, payment processing, and inventory management.",
+      "technologies": ["Java", "Spring Boot", "React.js", "Oracle DB", "REST APIs"],
+      "github": "https://github.com/alexjohnson/ecommerce-platform",
+      "demo": "https://ecommerce-demo.alexjohnson.dev",
+      "image": "/placeholder.svg?height=300&width=400",
+      "featured": true,
+      "status": "completed",
+      "startDate": "2023-01-15",
+      "endDate": "2023-06-30"
+    },
+    {
+      "id": 2,
+      "title": "Task Management System",
+      "description": "Enterprise task management application with real-time collaboration, role-based access control, and advanced reporting features.",
+      "technologies": ["Java", "Spring Boot", "TypeScript", "React.js", "WebSocket"],
+      "github": "https://github.com/alexjohnson/task-management",
+      "demo": "https://tasks-demo.alexjohnson.dev",
+      "image": "/placeholder.svg?height=300&width=400",
+      "featured": true,
+      "status": "completed",
+      "startDate": "2022-08-01",
+      "endDate": "2022-12-15"
+    },
+    {
+      "id": 3,
+      "title": "Data Analytics Dashboard",
+      "description": "Interactive dashboard for business intelligence with real-time data visualization, custom reports, and automated insights.",
+      "technologies": ["React.js", "Oracle DB", "Spring Boot", "TypeScript", "Chart.js"],
+      "github": "https://github.com/alexjohnson/analytics-dashboard",
+      "demo": "https://analytics-demo.alexjohnson.dev",
+      "image": "/placeholder.svg?height=300&width=400",
+      "featured": true,
+      "status": "completed",
+      "startDate": "2022-03-01",
+      "endDate": "2022-07-30"
+    },
+    {
+      "id": 4,
+      "title": "Microservices Architecture",
+      "description": "Scalable microservices system with service discovery, API gateway, and distributed caching for high-performance applications.",
+      "technologies": ["Java", "Spring Boot", "Docker", "Kubernetes", "Redis"],
+      "github": "https://github.com/alexjohnson/microservices-demo",
+      "demo": "https://microservices-demo.alexjohnson.dev",
+      "image": "/placeholder.svg?height=300&width=400",
+      "featured": false,
+      "status": "completed",
+      "startDate": "2021-10-01",
+      "endDate": "2022-02-28"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Java",
+      "level": 90,
+      "category": "Backend",
+      "yearsOfExperience": 5,
+      "description": "Expert in Java development with extensive experience in enterprise applications"
+    },
+    {
+      "name": "Spring Boot",
+      "level": 85,
+      "category": "Backend",
+      "yearsOfExperience": 4,
+      "description": "Proficient in building REST APIs and microservices with Spring Boot"
+    },
+    {
+      "name": "React.js",
+      "level": 80,
+      "category": "Frontend",
+      "yearsOfExperience": 3,
+      "description": "Strong experience in building modern, responsive user interfaces"
+    },
+    {
+      "name": "Oracle DB",
+      "level": 75,
+      "category": "Database",
+      "yearsOfExperience": 4,
+      "description": "Experienced in database design, optimization, and administration"
+    },
+    {
+      "name": "TypeScript",
+      "level": 70,
+      "category": "Frontend",
+      "yearsOfExperience": 2,
+      "description": "Proficient in type-safe JavaScript development"
+    },
+    {
+      "name": "REST APIs",
+      "level": 85,
+      "category": "Backend",
+      "yearsOfExperience": 4,
+      "description": "Expert in designing and implementing RESTful web services"
+    }
+  ]
+}
